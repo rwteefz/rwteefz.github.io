@@ -51,21 +51,22 @@ const MONTHS = ["january", "february", "march", "april", "may", "june", "july",
 /**
  * A point on the calendar for an award's "When", however it was written:
  * "December 2025", "2025-12" and a bare "2025" all place. Anything without a
- * year sorts to the end.
+ * year sorts to the end. Years step by 13 so a bare year (month 0) never ties
+ * with December of the year before.
  */
 const at = (period: string) => {
   const text = String(period ?? "").toLowerCase();
   const year = Number(text.match(/\d{4}/)?.[0] ?? 0);
-  if (!year) return Number.POSITIVE_INFINITY;
+  if (!year) return Number.NEGATIVE_INFINITY;
 
   const named = MONTHS.findIndex((month) => text.includes(month));
   const numeric = text.match(/\d{4}\s*[-/]\s*(\d{1,2})/);
   const month = named >= 0 ? named + 1 : numeric ? Number(numeric[1]) : 0;
-  return year * 12 + month;
+  return year * 13 + month;
 };
 
-// Oldest first, like Projects, whatever order site.json happens to list them.
-const honours = [...(siteData.honours as Honour[])].sort((a, b) => at(a.period) - at(b.period));
+// Newest first, whatever order site.json happens to list them.
+const honours = [...(siteData.honours as Honour[])].sort((a, b) => at(b.period) - at(a.period) || 0);
 
 // The list itself is a client component: filtering by subject happens in the
 // browser, with no page to fetch between one subject and the next.
