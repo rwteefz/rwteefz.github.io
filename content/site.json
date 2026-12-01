@@ -5,7 +5,7 @@
     "description": "Personal site of rwteefz: a compact log of learning, experiments, and shipped work.",
     "kicker": "PERSONAL NODE / 2026",
     "introduction": "I am pursuing dual bachelor’s degrees in Mathematics and Finance at Shandong University (SDU), with academic interests in differential geometry, functional analysis, machine learning, deep learning, and financial technology (FinTech).\n\nI intend to pursue graduate studies in statistics or quantitative finance at a university in Shanghai, with the possibility of continuing to doctoral study and eventually building my career there.",
-    "updated": "2026-08-25",
+    "updated": "2026-11-30",
     "status": "currently learning · building · documenting",
     "footer": "© 2026 rwteefz · built with plain HTML instincts and too much coffee"
   },
@@ -233,7 +233,7 @@
   ],
   "education": [
     {
-      "period": "2025-2029",
+      "period": "2025 - 2029",
       "title": "Shandong University",
       "logo": "/images/logo-shandong-university.png",
       "url": "https://www.sdu.edu.cn/",
@@ -307,7 +307,7 @@
     { "title": "SJTU — Maths", "url": "https://math.sjtu.edu.cn/" },
     { "title": "SJTU — Finance", "url": "https://en.saif.sjtu.edu.cn/" },
     { "title": "PKU", "url": "https://www.pku.edu.cn/" },
-    { "title": "PKU — Maths", "url": "https://www.math.pku.edu.cn/" },
+    { "title": "PKU — Maths", "url": "https://math.pku.edu.cn/" },
     { "title": "PKU — Finance", "url": "https://www.gsm.pku.edu.cn/" },
     { "title": "THU", "url": "https://www.tsinghua.edu.cn/" },
     { "title": "THU — Maths", "url": "https://math.tsinghua.edu.cn/" },
