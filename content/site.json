@@ -201,6 +201,16 @@
       "url": "/papers/abstract-algebra-hw-3"
     },
     {
+      "number": "02a",
+      "title": "From Beliefs to Alpha",
+      "date": "2026-12",
+      "tag": "talk / Quantitative Finance",
+      "category": "Quantitative Finance",
+      "description": "A talk for the SDU Quantitative Investment group on the logic of portfolio selection, read through four papers: Markowitz (1952), Tobin (1958), Sharpe (1964) and Fama–French (1993). It derives the critical line, the separation theorem and the CAPM on the board, then follows the three-factor intercept test to its modern meaning — alpha — and to how alpha factors are mined and validated today.",
+      "stack": "Beamer · 57 slides · read it on the site",
+      "url": "/papers/beliefs-to-alpha"
+    },
+    {
       "number": "01",
       "title": "math archive",
       "date": "2026",
@@ -428,6 +438,16 @@
       "pages": 11,
       "width": 2480,
       "height": 3508,
+      "note": "Reading view only. The pages are images, and the source PDF is not published — write to me if you would like a copy."
+    },
+    {
+      "slug": "beliefs-to-alpha",
+      "title": "From Beliefs to Alpha: The Quantitative Logic of Portfolio Selection",
+      "meta": "Talk slides · SDU Quantitative Investment · School of Economics, Shandong University · 57 slides · December 2026",
+      "summary": "Slides for a talk given on 4 December 2026, built around one pipeline — beliefs → optimal choice → prices → tests → alpha — and four papers that each answer one step. Markowitz (1952) reduces three securities to the plane, where expected return is affine and variance a quadratic form: isomean lines, isovariance ellipses, and a critical line derived by Lagrange multipliers. Tobin (1958) adds a riskless asset, turning the trade-off into a straight line of slope √(r⊤V⁻¹r) and separating which risky mix to hold from how much of it. Sharpe (1964) lets everyone do the same, so the tangency portfolio becomes the market, and S′(0) = 0 at the market gives the CAPM, with β read as a regression slope that splits systematic from unsystematic risk. Fama and French (1993) then test it: β does not price the size and book-to-market cross-section, three factors capture most of it, and the intercepts that survive — rejected by the GRS test at p ≈ 0.049 — are what we now call alpha. The talk closes with modern alpha-factor mining, from hand-crafted formulas to machine learning and large language models, and the higher bar of t > 3 that the factor zoo demands. The first 23 slides are the talk; the rest are backup slides with full derivations, errata in Markowitz's text, a counterexample to his exclusion claim, and Fama–French's tables in detail.",
+      "pages": 57,
+      "width": 1890,
+      "height": 1063,
       "note": "Reading view only. The pages are images, and the source PDF is not published — write to me if you would like a copy."
     }
   ]
